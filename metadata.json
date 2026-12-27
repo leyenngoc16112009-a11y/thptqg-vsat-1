@@ -1,0 +1,6 @@
+{
+  "name": "THPTQG × VSAT B00 Arena — Công Thức & Phòng Mô Phỏng",
+  "description": "Công cụ ôn thi khối B00 (Toán – Hóa – Sinh) với Bảng Tra Công Thức & Chỉ Số Nhanh 0ms, AI giải thích bản chất và 7 Phòng Mô Phỏng Khoa Học tương tác.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
